@@ -1,0 +1,13 @@
+Best model: Random Forest
+Split: Temporal holdout: test years >= 2023
+Training records: 120
+Testing records: 80
+
+            model  MAE_t_ha  RMSE_t_ha       R2
+    Random Forest  0.227550   0.350826 0.962692
+Gradient Boosting  0.248304   0.372249 0.957997
+    Decision Tree  0.262796   0.407566 0.949649
+Linear Regression  0.295440   0.414417 0.947942
+
+Metrics: MAE and RMSE are tonnes/hectare.
+R2 can be negative when predictions are worse than a mean baseline.
